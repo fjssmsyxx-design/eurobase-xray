@@ -1,1 +1,1 @@
-{"description":"Eurobase 部署配方（未实测）：Node.js 前置 HTTP 层 + Xray 二进制，VLESS+WS+TLS","engines":{"node":">=20 <25"},"main":"server.js","name":"eurobase-xray","private":true,"scripts":{"start":"sh start.sh"},"version":"1.0.0"}
+{"description":"Eurobase 部署配方（未实测）：Node.js 前置 HTTP 层 + Xray 二进制，VLESS+WS+TLS","engines":{"node":">=20 <25"},"main":"server.js","name":"eurobase-xray","private":true,"scripts":{"build":"node download-xray.js","start":"sh start.sh"},"version":"1.0.0"}
